@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 | [3280-convert-date-to-binary](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3280-convert-date-to-binary) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 ## String
@@ -32,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3467-transform-array-by-parity](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3467-transform-array-by-parity) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
