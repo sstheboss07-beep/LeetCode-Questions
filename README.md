@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [2104-sum-of-subarray-ranges](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3467-transform-array-by-parity](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3467-transform-array-by-parity) |
@@ -31,10 +32,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [3467-transform-array-by-parity](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3467-transform-array-by-parity) |
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [3467-transform-array-by-parity](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3467-transform-array-by-parity) |
 ## Brainteaser
 |  |
@@ -43,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0202-happy-number) |
 ## Two Pointers
 |  |
@@ -64,4 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
