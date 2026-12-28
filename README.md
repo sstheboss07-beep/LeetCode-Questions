@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [3099-harshad-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3280-convert-date-to-binary) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3894-traffic-signal-color](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3894-traffic-signal-color) |
