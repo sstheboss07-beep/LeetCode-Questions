@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [2104-sum-of-subarray-ranges](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/2104-sum-of-subarray-ranges) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [3467-transform-array-by-parity](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3467-transform-array-by-parity) |
 ## Counting
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0202-happy-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
