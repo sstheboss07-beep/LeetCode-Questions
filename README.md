@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [3099-harshad-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3280-convert-date-to-binary) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0202-happy-number) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -92,4 +94,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
