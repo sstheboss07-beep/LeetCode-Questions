@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0202-happy-number) |
 | [0263-ugly-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0319-bulb-switcher) |
+| [0367-valid-perfect-square](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0367-valid-perfect-square) |
 | [0672-bulb-switcher-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0367-valid-perfect-square](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0367-valid-perfect-square) |
 ## Pigeonhole Principle
 |  |
 | ------- |
