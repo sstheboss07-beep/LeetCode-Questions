@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0672-bulb-switcher-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0672-bulb-switcher-ii) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2544-alternating-digit-sum](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/2544-alternating-digit-sum) |
 | [3099-harshad-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3280-convert-date-to-binary) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
