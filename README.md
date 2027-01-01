@@ -104,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0278-first-bad-version) |
 | [0367-valid-perfect-square](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0367-valid-perfect-square) |
 ## Pigeonhole Principle
 |  |
@@ -121,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0075-sort-colors) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
