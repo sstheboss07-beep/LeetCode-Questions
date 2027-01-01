@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0058-length-of-last-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3280-convert-date-to-binary](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3280-convert-date-to-binary) |
 | [3894-traffic-signal-color](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3894-traffic-signal-color) |
