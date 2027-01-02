@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0058-length-of-last-word) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3280-convert-date-to-binary](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3280-convert-date-to-binary) |
 | [3894-traffic-signal-color](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/3894-traffic-signal-color) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/0202-happy-number) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1015-smallest-integer-divisible-by-k) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sstheboss07-beep/LeetCode-Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
